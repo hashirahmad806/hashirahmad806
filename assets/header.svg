@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 254" role="img" aria-label="Hashir Ahmad, AI engineer and full-stack developer, Peshawar, Pakistan. How my agents work: validate, draft, human check, act, record.">
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px}
+.t{animation:go 7s ease-in-out infinite}
+@keyframes go{0%{transform:translateX(0);opacity:0}5%{opacity:1}18%{transform:translateX(180px)}36%,58%{transform:translateX(370px)}76%{transform:translateX(550px)}92%{transform:translateX(702px);opacity:1}100%{transform:translateX(702px);opacity:0}}
+.ok{animation:ok 7s linear infinite}
+@keyframes ok{0%,50%{opacity:0}53%,92%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.t{animation:none;transform:translateX(370px)}.ok{animation:none}}
+</style>
+<rect width="880" height="254" rx="10" fill="#12302f"/>
+<text x="30" y="78" font-size="54" font-weight="700" letter-spacing="-1.5" fill="#fbf5e9">Hashir Ahmad</text>
+<text x="32" y="112" font-size="19" fill="#a9c0bf">AI engineer and full-stack developer in Peshawar, Pakistan</text>
+<rect class="s s0" x="32" y="176" width="132" height="46" rx="5" fill="#1d4442"/><text x="98.0" y="204" text-anchor="middle" class="m" fill="#fbf5e9">validate</text><path d="M164 199H212" stroke="#4d7573" stroke-width="2"/><rect class="s s1" x="212" y="176" width="132" height="46" rx="5" fill="#1d4442"/><text x="278.0" y="204" text-anchor="middle" class="m" fill="#fbf5e9">draft</text><path d="M344 199H392" stroke="#4d7573" stroke-width="2"/><rect class="s s2" x="392" y="176" width="152" height="46" rx="5" fill="#f0b04f"/><text x="468.0" y="204" text-anchor="middle" class="m" fill="#12302f" font-weight="700">human check</text><path d="M544 199H592" stroke="#4d7573" stroke-width="2"/><rect class="s s3" x="592" y="176" width="112" height="46" rx="5" fill="#1d4442"/><text x="648.0" y="204" text-anchor="middle" class="m" fill="#fbf5e9">act</text><path d="M704 199H752" stroke="#4d7573" stroke-width="2"/><rect class="s s4" x="752" y="176" width="96" height="46" rx="5" fill="#1d4442"/><text x="800.0" y="204" text-anchor="middle" class="m" fill="#fbf5e9">record</text>
+<circle class="t" cx="98" cy="164" r="6" fill="#f0b04f"/>
+<text class="ok" x="468" y="242" text-anchor="middle" font-size="13" fill="#f0b04f">approved</text>
+</svg>
