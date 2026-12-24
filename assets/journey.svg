@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 146" role="img" aria-label="Learning journey in 2026: machine learning from April, deep learning from May, LangChain from September, LangGraph from December, now building agentic AI systems">
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.l{stroke-dasharray:676;animation:draw 2.4s ease-out backwards}
+.p{animation:show .5s ease-out backwards}
+@keyframes draw{from{stroke-dashoffset:676}}
+@keyframes show{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){.l,.p{animation:none}}
+</style>
+<rect width="880" height="146" rx="10" fill="#12302f"/>
+<path d="M92 74H768" stroke="#1d4442" stroke-width="3"/>
+<path class="l" d="M92 74H768" stroke="#f0b04f" stroke-width="3"/>
+<g class="p" style="animation-delay:0.3s"><circle cx="92" cy="74" r="8" fill="#fbf5e9"/><text x="92" y="42" text-anchor="middle" font-size="14" fill="#a9c0bf">Apr 2026</text><text x="92" y="116" text-anchor="middle" font-size="17" font-weight="700" fill="#fbf5e9">Machine learning</text></g><g class="p" style="animation-delay:0.8s"><circle cx="262" cy="74" r="8" fill="#fbf5e9"/><text x="262" y="42" text-anchor="middle" font-size="14" fill="#a9c0bf">May 2026</text><text x="262" y="116" text-anchor="middle" font-size="17" font-weight="700" fill="#fbf5e9">Deep learning</text></g><g class="p" style="animation-delay:1.3s"><circle cx="424" cy="74" r="8" fill="#fbf5e9"/><text x="424" y="42" text-anchor="middle" font-size="14" fill="#a9c0bf">Sep 2026</text><text x="424" y="116" text-anchor="middle" font-size="17" font-weight="700" fill="#fbf5e9">LangChain</text></g><g class="p" style="animation-delay:1.8s"><circle cx="586" cy="74" r="8" fill="#fbf5e9"/><text x="586" y="42" text-anchor="middle" font-size="14" fill="#a9c0bf">Dec 2026</text><text x="586" y="116" text-anchor="middle" font-size="17" font-weight="700" fill="#fbf5e9">LangGraph</text></g><g class="p" style="animation-delay:2.3s"><circle cx="768" cy="74" r="11" fill="#f0b04f"/><text x="768" y="42" text-anchor="middle" font-size="14" fill="#a9c0bf">Now</text><text x="768" y="116" text-anchor="middle" font-size="17" font-weight="700" fill="#f0b04f">Agentic AI systems</text></g>
+</svg>

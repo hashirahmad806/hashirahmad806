@@ -49,6 +49,19 @@ I build client websites, and AI agents that do office work with a person approvi
 - **[RAG app](https://github.com/hashirahmad806/Lang_chain_Learning/tree/main/Laing_Chain_Course/projects/RAG_APP):** answers questions from documents using LangChain and MongoDB Atlas Vector Search.
 - **[Plant disease classifier](https://github.com/hashirahmad806/Plant_Village_Deep_Learing_Project):** a convolutional neural network that spots disease in leaf photos. TensorFlow, Keras, FastAPI.
 
+## My learning journey
+
+<img src="assets/journey.svg" alt="Learning journey in 2026: machine learning from April, deep learning from May, LangChain from September, LangGraph from December, now building agentic AI systems." width="100%">
+
+I'm working towards agentic AI one layer at a time: how models learn, then how to give them tools and memory, then how to control what they do.
+
+| Stage | What I studied | Notebooks and code |
+| --- | --- | --- |
+| **Machine learning** | Regression, SVMs, decision trees, ensembles, hyperparameter tuning, class imbalance | [Course notebooks](https://github.com/hashirahmad806/Machine_Learning_And_Deep-Learning), [algorithm tasks](https://github.com/hashirahmad806/Machine_Learning_Algorithms_tasks) |
+| **Deep learning** | Neural networks, CNNs, transfer learning, LSTMs, Word2Vec, attention | [Practice projects](https://github.com/hashirahmad806/Machine_Deep_Learning_Tasks), [next-word predictor](https://github.com/hashirahmad806/Next_Word_Predictor_Using_Lstm_Project) |
+| **LangChain** | Prompts, chains, embeddings, RAG, tools, memory | [Notes](https://github.com/hashirahmad806/Lang_chain_Learning), [four small apps](https://github.com/hashirahmad806/LangChain_Projects), [LangChain Academy course, in progress](https://github.com/hashirahmad806/LangChain_Academy-) |
+| **LangGraph** | State, reducers, routing, checkpoints, human approval, parallel steps | [Concept notebooks](https://github.com/hashirahmad806/LangGraph) |
+
 ## My daily work
 
 <img src="https://raw.githubusercontent.com/hashirahmad806/hashirahmad806/output/activity.svg" alt="Contributions, current and longest streak, and daily activity for the last 30 days" width="100%">
